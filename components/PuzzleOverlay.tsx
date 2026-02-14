@@ -9,6 +9,9 @@ import { SliderSyncPuzzle } from '../puzzles/SliderSyncPuzzle';
 import { AIRiddlePuzzle } from '../puzzles/AIRiddlePuzzle';
 import { MemoryPathPuzzle } from '../puzzles/MemoryPathPuzzle';
 import { HiddenObjectPuzzle } from '../puzzles/HiddenObjectPuzzle';
+import { ToggleLogicPuzzle } from '../puzzles/ToggleLogicPuzzle';
+import { CombinationDialPuzzle } from '../puzzles/CombinationDialPuzzle';
+import { ReactionTimePuzzle } from '../puzzles/ReactionTimePuzzle';
 
 interface Props {
   lock: Lock;
@@ -35,8 +38,13 @@ export const PuzzleOverlay: React.FC<Props> = ({ lock, onUnlock, onClose }) => {
         return <MemoryPathPuzzle onUnlock={onUnlock} />;
       case 'HIDDEN_OBJECT':
         return <HiddenObjectPuzzle onUnlock={onUnlock} />;
+      case 'TOGGLE_LOGIC':
+        return <ToggleLogicPuzzle onUnlock={onUnlock} />;
+      case 'COMBINATION_DIAL':
+        return <CombinationDialPuzzle onUnlock={onUnlock} />;
+      case 'REACTION_TIME':
+        return <ReactionTimePuzzle onUnlock={onUnlock} />;
       default:
-        // Placeholder for remaining puzzles to keep the demo functional
         return (
           <div className="flex flex-col items-center justify-center space-y-4">
             <p className="text-slate-400 italic">This is a complex mechanism ({lock.type})...</p>

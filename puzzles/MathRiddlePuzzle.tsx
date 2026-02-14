@@ -19,6 +19,18 @@ const RIDDLES: Record<number, { text: string; answer: string }> = {
   5: {
     text: "Calculate the total hours in a standard week cycle (24 x 7).",
     answer: "168"
+  },
+  10: {
+    text: "What is the product of 12 multiplied by 12?",
+    answer: "144"
+  },
+  11: {
+    text: "What is 100 divided by 4?",
+    answer: "25"
+  },
+  12: {
+    text: "What is the sum of forty-two and fifty-eight?",
+    answer: "100"
   }
 };
 

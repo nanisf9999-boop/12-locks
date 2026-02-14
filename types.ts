@@ -15,7 +15,6 @@ export type PuzzleType =
   | 'TOGGLE_LOGIC'
   | 'HIDDEN_OBJECT'
   | 'COMBINATION_DIAL'
-  | 'SHAPE_FIT'
   | 'REACTION_TIME';
 
 export interface Lock {

@@ -1,7 +1,5 @@
 {
-  "name": "Copy of 12 Locks: The Digital Escape",
-  "description": "A high-stakes puzzle game where you must solve 12 unique logic and interaction puzzles to open the vault. Featuring an AI hint system powered by Gemini.",
-  "requestFramePermissions": [
-    "microphone"
-  ]
+  "name": "12 Locks: Vault 7-X",
+  "description": "The ultimate digital escape room challenge. Bypass 12 high-security locks using logic, memory, and AI-assisted infiltration protocols. Features persistent progress and cyber-noir aesthetics.",
+  "requestFramePermissions": []
 }
