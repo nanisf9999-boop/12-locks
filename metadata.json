@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 12 Locks: The Digital Escape",
+  "description": "A high-stakes puzzle game where you must solve 12 unique logic and interaction puzzles to open the vault. Featuring an AI hint system powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
